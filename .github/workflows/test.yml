@@ -10,8 +10,8 @@ jobs:
         node-version: [16.x, 18.x]
 
     steps:
-    - uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+    - uses: actions/checkout@v3.7.0
+    - uses: actions/setup-node@v3.9.1
       with:
         node-version: ${{ matrix.node-version }}
         cache: 'yarn'
